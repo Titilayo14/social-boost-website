@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Social Boost Service</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="manifest" href="manifest.json"> 
+</head>
+<body>
+    
+    <header>
+        <a href="index.html" class="logo">Social Boost</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>📞 Get in Touch with Social Boost ✉️</h2>
+        <p>For immediate order inquiries, support, or custom requests, please use our primary communication channel below.</p>
+
+        <div class="contact-block">
+            <h3>Primary Contact Channel</h3>
+            <p>The fastest way to reach us for service activation and payment confirmation is via WhatsApp.</p>
+            
+            <div class="info-box">
+                <h4>WhatsApp Support Line</h4>
+                <p>
+                    <span style="color: #ffdd57; font-weight: bold;">Number:</span> 07076483717
+                </p>
+                <a href="https://wa.me/2347076483717" class="cta-button contact-link" target="_blank" style="margin-top: 10px;">
+                    Chat with Us Now on WhatsApp
+                </a>
+            </div>
+            
+            <p style="margin-top: 30px;">
+                **Note:** Please be ready with your order details and proof of payment when contacting support.
+            </p>
+        </div>
+
+        <div class="order-form">
+            <h3 style="color: white; margin-bottom: 20px;">Send a Direct Inquiry</h3>
+            <form action="https://wa.me/2347076483717" method="get" target="_blank">
+                <input type="hidden" name="text" id="whatsapp_message" value="Hello Social Boost, I have a general inquiry.">
+                
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+                <label for="email">Your Email (Optional):</label>
+                <input type="text" id="email" name="email" placeholder="email@example.com">
+
+                <label for="message">Your Inquiry:</label>
+                <textarea id="message" name="message" rows="4" placeholder="I have a question about custom package pricing..." style="width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #555; background-color: #333; color: white; border-radius: 4px; box-sizing: border-box; font-size: 1em;"></textarea>
+
+                <button type="submit" class="cta-button" style="background-color: #25D366;">
+                    Send Inquiry via WhatsApp
+                </button>
+            </form>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Social Boost Service. All rights reserved.</p>
+        <p>Warning: This is a manual payment service. Read Terms before ordering.</p>
+    </footer>
+
+</body>
+</html>
